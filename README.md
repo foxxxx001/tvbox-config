@@ -12,7 +12,7 @@
 ## 一、源可用性状态
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-11-30 05:30:54（北京时间） · 成功 **19/19** 个源
+> 🔄 最近更新：2026-11-30 18:49:18（北京时间） · 成功 **19/19** 个源
 
 | 配置源 | 状态 | 使用地址 |
 | --- | --- | --- |
@@ -33,7 +33,7 @@
 | 俊宇 | ✅ 成功 | `https://0.wudaozhe.net/tvbox/俊宇.json` |
 | clun | ✅ 成功 | `https://0.wudaozhe.net/tvbox/clun.json` |
 | 东篱 | ✅ 成功 | `https://0.wudaozhe.net/tvbox/东篱.json` |
-| 二月红 | ✅ 成功 | `https://700sjro44343.vicp.fun/eggp/0211/tv.json` |
+| 二月红 | 📦 缓存 | 上次成功配置（本次更新未抓到，沿用缓存） |
 | 芙蕾 | ✅ 成功 | `https://gitee.com/fuleishu/fulei/raw/master/fuleixyx.json` |
 <!-- STATUS_END -->
 
