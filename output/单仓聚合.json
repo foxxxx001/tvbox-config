@@ -2476,7 +2476,7 @@
     },
     {
       "key": "点我切源",
-      "name": "片单┃ <修复夸父扫码>",
+      "name": "片单┃ <Fix瓜子>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -2721,28 +2721,17 @@
       "timeout": 10,
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 0
+      "changeable": 1
     },
     {
-      "key": "奥特",
-      "name": "🏝奥特┃多线",
+      "key": "皮蛋",
+      "name": "🏝皮蛋┃多线",
       "type": 3,
-      "api": "csp_AueteGuard",
+      "api": "csp_PianDiGuard",
       "timeout": 10,
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
-    },
-    {
-      "key": "新6V",
-      "name": "🧲新6V┃磁力",
-      "type": 3,
-      "api": "csp_SixVGuard",
-      "timeout": 10,
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "ext": "https://www.xb6v.com/"
     },
     {
       "key": "AiDj",
@@ -2758,6 +2747,17 @@
       "quickSearch": 1,
       "searchable": 1,
       "changeable": 0
+    },
+    {
+      "key": "新6V",
+      "name": "🧲新6V┃磁力",
+      "type": 3,
+      "api": "csp_SixVGuard",
+      "timeout": 10,
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "ext": "https://www.xb6v.com/"
     },
     {
       "key": "多多",
@@ -3892,7 +3892,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261127】🐮",
+      "name": "🐮【更新日期:20261203-1】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -4088,6 +4088,15 @@
       "changeable": 0
     },
     {
+      "key": "WexAiGuLu",
+      "name": "💥咕噜┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiGuLuGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
       "key": "WexAiDuBoKu",
       "name": "💥独播┃秒播💥",
       "type": 3,
@@ -4128,6 +4137,24 @@
       "name": "💥贱片┃秒播💥",
       "type": 3,
       "api": "csp_WexAiJianPianGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "WexAiPingGuo",
+      "name": "💥苹果┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiPingGuoGuard",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0
+    },
+    {
+      "key": "WexAiJuZhi",
+      "name": "💥橘汁┃秒播💥",
+      "type": 3,
+      "api": "csp_WexAiJuZhiGuard",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0
@@ -5301,24 +5328,6 @@
       "timeout": 60
     },
     {
-      "key": "八零",
-      "name": "八零 • 4K",
-      "type": 3,
-      "api": "csp_PanWebShare",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "https://woog.nxog.eu.org",
-          "https://ogkk.nxog.eu.org",
-          "https://woog.430520.xyz"
-        ]
-      },
-      "timeout": 60
-    },
-    {
       "key": "虎斑",
       "name": "虎斑 • 4K",
       "type": 3,
@@ -6065,42 +6074,24 @@
       "ext": "http://www.英格里希嗷呜.top/moWobg"
     },
     {
-      "name": "🚀┃韩剧┃秒播",
-      "key": "Hxq",
+      "name": "🍿┃橘汁┃4 K",
+      "key": "AppPtbJuzhi",
       "type": 3,
-      "api": "csp_HxqAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "name": "🚀┃瓜子┃秒播",
-      "key": "aowu_Guazi",
-      "type": 3,
-      "api": "csp_GuaziAmns",
+      "api": "csp_AppPtbAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "http://www.英格里希嗷呜.top/Guazi"
+      "ext": "http://www.英格里希嗷呜.top/Juzhi"
     },
     {
-      "name": "🚀┃金牌┃秒播",
-      "key": "JinPai",
+      "name": "🍿┃雪梨┃4 K",
+      "key": "AppPtbXpguo",
       "type": 3,
-      "api": "csp_JinPaiAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "name": "🚀┃秋天┃秒播",
-      "key": "NewGrV2",
-      "type": 3,
-      "api": "csp_NewGrV2Amns",
+      "api": "csp_AppPtbAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "http://www.英格里希嗷呜.top/NewGrV2"
+      "ext": "http://www.英格里希嗷呜.top/Xpguo"
     },
     {
       "name": "📦┃师兄┃APP",
@@ -6319,6 +6310,44 @@
       "changeable": 1
     },
     {
+      "name": "🚀┃韩剧┃秒播",
+      "key": "Hxq",
+      "type": 3,
+      "api": "csp_HxqAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "🚀┃瓜子┃秒播",
+      "key": "aowu_Guazi",
+      "type": 3,
+      "api": "csp_GuaziAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "http://www.英格里希嗷呜.top/Guazi"
+    },
+    {
+      "name": "🚀┃金牌┃秒播",
+      "key": "JinPai",
+      "type": 3,
+      "api": "csp_JinPaiAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "name": "🚀┃冬天┃秒播",
+      "key": "NewGrV2",
+      "type": 3,
+      "api": "csp_NewGrV2Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "http://www.英格里希嗷呜.top/NewGrV2"
+    },
+    {
       "name": "🛸┃厂长┃蓝光",
       "key": "Czzy",
       "type": 3,
@@ -6337,16 +6366,6 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "http://www.英格里希嗷呜.top/Libvio"
-    },
-    {
-      "name": "🔆┃橘汁┃快速",
-      "key": "Juzhi",
-      "type": 3,
-      "api": "csp_JuzhiAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "http://www.英格里希嗷呜.top/Juzhi"
     },
     {
       "name": "🔆┃热播┃快速",
@@ -7221,7 +7240,7 @@
       "timeout": 60
     },
     {
-      "key": "xinfunianian_八零",
+      "key": "八零",
       "name": "八零 • 4K",
       "type": 3,
       "api": "csp_PanWebShare",
@@ -9994,7 +10013,7 @@
       "changeable": 0
     },
     {
-      "key": "tinghao_奥特",
+      "key": "奥特",
       "name": "🏝奥特┃多线",
       "type": 3,
       "api": "csp_AueteGuard",
