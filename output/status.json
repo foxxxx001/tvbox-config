@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-10-20 03:34:46",
+  "updated_at": "2026-12-12 14:52:00",
   "repo": "foxxxx001/tvbox-config",
   "sources": [
     {
       "id": "X4",
       "name": "X4菠菜园",
       "ok": true,
-      "used_url": "https://0.wudaozhe.net/tvbox/X4菠菜园.json",
-      "error": null
+      "used_url": "https://0.wudaozhe.net/5/x4.json",
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "id": "fantaiying",
@@ -63,6 +63,62 @@
       "name": "菜妮丝",
       "ok": true,
       "used_url": "https://0.wudaozhe.net/tvbox/菜妮丝.json",
+      "error": null
+    },
+    {
+      "id": "nanfeng",
+      "name": "南风",
+      "ok": true,
+      "used_url": "https://0.wudaozhe.net/tvbox/南风.json",
+      "error": null
+    },
+    {
+      "id": "laozhang",
+      "name": "老张",
+      "ok": true,
+      "used_url": "https://0.wudaozhe.net/tvbox/老张.json",
+      "error": null
+    },
+    {
+      "id": "tinghao",
+      "name": "挺好",
+      "ok": true,
+      "used_url": "https://0.wudaozhe.net/tvbox/挺好.json",
+      "error": null
+    },
+    {
+      "id": "xiaoma",
+      "name": "小马",
+      "ok": true,
+      "used_url": "https://0.wudaozhe.net/tvbox/小马.json",
+      "error": null
+    },
+    {
+      "id": "zhouJ",
+      "name": "周J",
+      "ok": true,
+      "used_url": "https://0.wudaozhe.net/tvbox/周J.json",
+      "error": null
+    },
+    {
+      "id": "junyu",
+      "name": "俊宇",
+      "ok": true,
+      "used_url": "https://0.wudaozhe.net/tvbox/俊宇.json",
+      "error": null
+    },
+    {
+      "id": "clun",
+      "name": "clun",
+      "ok": true,
+      "used_url": "https://0.wudaozhe.net/tvbox/clun.json",
+      "error": null
+    },
+    {
+      "id": "dongli",
+      "name": "东篱",
+      "ok": true,
+      "used_url": "https://0.wudaozhe.net/tvbox/东篱.json",
       "error": null
     },
     {
