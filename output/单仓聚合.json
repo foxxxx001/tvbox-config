@@ -4874,13 +4874,6 @@
       "api": "csp_LocalFile"
     },
     {
-      "key": "预告",
-      "name": "新片 • 预告",
-      "type": 3,
-      "api": "csp_YGP",
-      "searchable": 0
-    },
-    {
       "key": "热播影视",
       "name": "热播 • APP",
       "type": 3,
@@ -5419,6 +5412,24 @@
       "timeout": 60
     },
     {
+      "key": "泡沫",
+      "name": "泡沫 • 4K",
+      "type": 3,
+      "api": "csp_Pomo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "site": [
+          "https://pomo.mom",
+          "https://pomo4k.mom",
+          "https://www.omo1.cc",
+          "https://www.omo2.cc",
+          "https://www.omo3.cc"
+        ]
+      },
+      "timeout": 60
+    },
+    {
       "key": "爱盼",
       "name": "爱盼 • 4K",
       "type": 3,
@@ -5528,13 +5539,6 @@
       "type": 3,
       "api": "csp_Jpys",
       "ext": "https://www.sunnafh.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
-    },
-    {
-      "key": "骚火影视",
-      "name": "骚火 • 影视",
-      "type": 3,
-      "api": "csp_SaoHuo",
-      "ext": "https://shdy5.us"
     },
     {
       "key": "爱看机器人",
@@ -6821,7 +6825,7 @@
       "api": "csp_LocalFile"
     },
     {
-      "key": "xinfunianian_预告",
+      "key": "预告",
       "name": "新片 • 预告",
       "type": 3,
       "api": "csp_YGP",
@@ -7382,7 +7386,7 @@
       "ext": "https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn"
     },
     {
-      "key": "xinfunianian_骚火影视",
+      "key": "骚火影视",
       "name": "骚火 • 影视",
       "type": 3,
       "api": "csp_SaoHuo",
