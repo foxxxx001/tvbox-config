@@ -2998,6 +2998,20 @@
       "searchable": 1
     },
     {
+      "key": "HonHon",
+      "name": "🍅┆红红┆短剧",
+      "type": 3,
+      "api": "csp_HonHon",
+      "searchable": 1,
+      "quickSearch": 1,
+      "genre": "shortdrama",
+      "filterable": 1,
+      "ext": {
+        "host": "https://honhon.wya6.com",
+        "quality": "http:///1080p"
+      }
+    },
+    {
       "key": "bili",
       "name": "🎨┆笔触┆琉璃",
       "type": 3,
@@ -5487,6 +5501,54 @@
       "timeout": 60
     },
     {
+      "key": "七猫短剧",
+      "name": "七猫 • 短剧",
+      "type": 3,
+      "api": "csp_ShortQimao",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "河马短剧",
+      "name": "河马 • 短剧",
+      "type": 3,
+      "api": "csp_ShortHema",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "围观短剧",
+      "name": "围观 • 短剧",
+      "type": 3,
+      "api": "csp_ShortWeiguan",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "好看短剧",
+      "name": "好看 • 短剧",
+      "type": 3,
+      "api": "csp_ShortHaokan",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "星芽短剧",
+      "name": "星芽 • 短剧",
+      "type": 3,
+      "api": "csp_ShortXingya",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "果果短剧",
+      "name": "果果 • 短剧",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "ext": {
+        "请求头": "https://9877.kstore.space/User-Agent$MOBILE_UA",
+        "编码": "https://9877.kstore.space/UTF-8",
+        "分类": "https://9877.kstore.space/重生$1#穿越$2#爽剧$3#言情$4#都市$5#古装$6#悬疑$7#剧情$8",
+        "分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
+      },
+      "genre": "shortdrama"
+    },
+    {
       "key": "看剧",
       "name": "看剧 • 影视",
       "type": 3,
@@ -5521,7 +5583,20 @@
       "key": "瓜子影视",
       "name": "瓜子 • 影视",
       "type": 3,
-      "api": "csp_Gz360"
+      "api": "csp_Gz360",
+      "ext": {
+        "site": [
+          "https://sdapi.wjwyms.com",
+          "https://apinew.uozvr.com",
+          "https://api.w32z7vtd.com",
+          "https://apinew.qksov.com",
+          "https://apinew.qwepe.com",
+          "https://gzapi.45366fut.com",
+          "https://gzapi.n55zw7th.com",
+          "https://gzapi.tt9butrf.com",
+          "https://gzapi.unggfd5u.com"
+        ]
+      }
     },
     {
       "key": "厂长影视",
@@ -6329,6 +6404,77 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "http://www.英格里希嗷呜.top/Libvio"
+    },
+    {
+      "name": "📽️┃嗷嗚┃短剧",
+      "key": "DjHggg",
+      "type": 3,
+      "api": "csp_HgggAmns",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": "http://www.英格里希嗷呜.top/DjHggg",
+      "genre": "shortdrama"
+    },
+    {
+      "name": "📽️┃豪堪┃短剧",
+      "key": "HHkk",
+      "type": 3,
+      "api": "csp_HHkkAmns",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 1,
+      "genre": "shortdrama"
+    },
+    {
+      "name": "📽️┃盒马┃短剧",
+      "key": "Hema",
+      "type": 3,
+      "api": "csp_HemaAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama"
+    },
+    {
+      "name": "📽️┃拜拜┃短剧",
+      "key": "Bddj",
+      "type": 3,
+      "api": "csp_BddjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama"
+    },
+    {
+      "name": "📽️┃围观┃短剧",
+      "key": "Wgdj",
+      "type": 3,
+      "api": "csp_WgdjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama"
+    },
+    {
+      "name": "📽️┃喵喵┃短剧",
+      "key": "Qmdj",
+      "type": 3,
+      "api": "csp_QmdjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama"
+    },
+    {
+      "name": "📽️┃星星┃短剧",
+      "key": "Xydj",
+      "type": 3,
+      "api": "csp_XydjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama"
     },
     {
       "name": "🔆┃雪梨┃快速",
@@ -7357,6 +7503,54 @@
       "timeout": 60
     },
     {
+      "key": "xinfunianian_七猫短剧",
+      "name": "七猫 • 短剧",
+      "type": 3,
+      "api": "csp_ShortQimao",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "xinfunianian_河马短剧",
+      "name": "河马 • 短剧",
+      "type": 3,
+      "api": "csp_ShortHema",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "xinfunianian_围观短剧",
+      "name": "围观 • 短剧",
+      "type": 3,
+      "api": "csp_ShortWeiguan",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "xinfunianian_好看短剧",
+      "name": "好看 • 短剧",
+      "type": 3,
+      "api": "csp_ShortHaokan",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "xinfunianian_星芽短剧",
+      "name": "星芽 • 短剧",
+      "type": 3,
+      "api": "csp_ShortXingya",
+      "genre": "shortdrama"
+    },
+    {
+      "key": "xinfunianian_果果短剧",
+      "name": "果果 • 短剧",
+      "type": 3,
+      "api": "csp_XBPQ",
+      "ext": {
+        "请求头": "http://150.158.52.248/tgyg/User-Agent$MOBILE_UA",
+        "编码": "http://150.158.52.248/tgyg/UTF-8",
+        "分类": "http://150.158.52.248/tgyg/重生$1#穿越$2#爽剧$3#言情$4#都市$5#古装$6#悬疑$7#剧情$8",
+        "分类url": "https://www.mochadj.com/i/{cateId}-{catePg}.html"
+      },
+      "genre": "shortdrama"
+    },
+    {
       "key": "飞娱影视",
       "name": "飞娱 • 影视",
       "type": 3,
@@ -7879,8 +8073,8 @@
       "timeout": 30,
       "ext": {
         "site_urls": [
-          "http://sd.sduc.site/",
-          "http://sd.sduc.site/"
+          "http://sd.sduc.live/",
+          "http://go.sduc.live/"
         ],
         "threadinfo": {
           "chunksize": 512,
@@ -9063,6 +9257,84 @@
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
     },
     {
+      "name": "🎬短剧",
+      "key": "nanfeng_DjHggg",
+      "type": 3,
+      "api": "csp_HgggAmns",
+      "searchable": 0,
+      "quickSearch": 0,
+      "changeable": 1,
+      "ext": "https://ghproxy.monkeyray.net/raw.githubusercontent.com/yoursmile66/TVBox/main/DjHggg",
+      "genre": "shortdrama",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+    },
+    {
+      "name": "🎬豪堪短剧",
+      "key": "nanfeng_HHkk",
+      "type": 3,
+      "api": "csp_HHkkAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+    },
+    {
+      "name": "🎬盒马短剧",
+      "key": "nanfeng_Hema",
+      "type": 3,
+      "api": "csp_HemaAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+    },
+    {
+      "name": "🎬拜拜短剧",
+      "key": "nanfeng_Bddj",
+      "type": 3,
+      "api": "csp_BddjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+    },
+    {
+      "name": "🎬围观短剧",
+      "key": "nanfeng_Wgdj",
+      "type": 3,
+      "api": "csp_WgdjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+    },
+    {
+      "name": "🎬喵喵短剧",
+      "key": "nanfeng_Qmdj",
+      "type": 3,
+      "api": "csp_QmdjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+    },
+    {
+      "name": "🎬星星短剧",
+      "key": "nanfeng_Xydj",
+      "type": 3,
+      "api": "csp_XydjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama",
+      "jar": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png"
+    },
+    {
       "name": "📖富强听书",
       "key": "nanfeng_TSty",
       "type": 3,
@@ -9606,6 +9878,18 @@
         "ratio": 1.33
       },
       "changeable": 1
+    },
+    {
+      "key": "旺旺短剧",
+      "name": "旺旺短剧",
+      "type": 1,
+      "api": "https://zhangqun1818.serv00.net/ww.php",
+      "style": {
+        "type": "rect",
+        "ratio": 1.33
+      },
+      "searchable": 1,
+      "changeable": 0
     },
     {
       "key": "采集集合",
@@ -11169,6 +11453,16 @@
       "changeable": 1
     },
     {
+      "name": "呜嗷短剧",
+      "key": "短剧",
+      "type": 3,
+      "api": "csp_HgggAmns",
+      "searchable": 1,
+      "quickSearch": 0,
+      "changeable": 0,
+      "genre": "shortdrama"
+    },
+    {
       "key": "商店",
       "name": "🍬应用商店",
       "type": 3,
@@ -11492,12 +11786,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1
-    },
-    {
-      "key": "py_apples",
-      "name": "苹果[py]",
-      "type": 3,
-      "api": "https://clun.top/py/apples.py"
     },
     {
       "key": "py_maple",
@@ -12785,6 +13073,44 @@
       ]
     },
     {
+      "key": "juheduanju",
+      "name": "🌟｜聚合｜短剧",
+      "type": 3,
+      "api": "csp_JuheShortDrama",
+      "changeable": 0,
+      "filterable": 1
+    },
+    {
+      "key": "HeMa",
+      "name": "🌟｜盒马｜短剧",
+      "type": 3,
+      "api": "csp_HeMa",
+      "searchable": 0,
+      "changeable": 0,
+      "filterable": 1
+    },
+    {
+      "key": "dongli_星芽短剧",
+      "name": "🌟丨星芽丨短剧",
+      "type": 3,
+      "api": "https://chigua.eu.org/py/星芽短剧.py",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "genre": "shortdrama"
+    },
+    {
+      "key": "七星短剧",
+      "name": "🌟丨七星丨短剧",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/48e9d346cdf6da376c53136693bec95a.py",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "xiqu",
       "name": "♦｜戏曲┃大全",
       "type": 3,
@@ -13625,6 +13951,16 @@
       "ext": "https://z.qiqiv.cn/666/json/Bili.json"
     },
     {
+      "key": "csp_Bili短剧",
+      "name": "🅱️┃哔哩┃短剧",
+      "type": 3,
+      "api": "csp_Bili",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 0,
+      "ext": "https://z.qiqiv.cn/666/json/Bili短剧.json"
+    },
+    {
       "key": "影视解说",
       "name": "🎬┃影视┃解说",
       "type": 3,
@@ -14208,14 +14544,14 @@
       }
     },
     {
-      "key": "果果短剧",
+      "key": "fuleixyx_果果短剧",
       "name": "果果丨短剧合集",
       "type": 3,
       "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/James/refs/heads/main/py/hgtv.py",
       "genre": "shortdrama"
     },
     {
-      "key": "河马短剧",
+      "key": "fuleixyx_河马短剧",
       "name": "河马｜短剧合集",
       "type": 3,
       "api": "csp_HemaDJ",
@@ -14226,7 +14562,7 @@
       "genre": "shortdrama"
     },
     {
-      "key": "好看短剧",
+      "key": "fuleixyx_好看短剧",
       "name": "好看｜短剧合集",
       "type": 3,
       "api": "csp_HKDJ",
@@ -14237,7 +14573,7 @@
       "genre": "shortdrama"
     },
     {
-      "key": "围观短剧",
+      "key": "fuleixyx_围观短剧",
       "name": "围观｜短剧合集",
       "type": 3,
       "api": "csp_WeiguanDJ",
@@ -14258,7 +14594,7 @@
       "filterable": 1
     },
     {
-      "key": "星芽短剧",
+      "key": "fuleixyx_星芽短剧",
       "name": "星芽｜短剧合集",
       "type": 3,
       "api": "https://gitee.com/fuleishu/fulei/raw/master/json/星芽短剧.py",
@@ -14267,6 +14603,13 @@
       "quickSearch": 1,
       "filterable": 1,
       "genre": "shortdrama"
+    },
+    {
+      "key": "py聚合短剧",
+      "name": "短剧丨聚合短剧",
+      "type": 3,
+      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/tushen6/Tomorrow/refs/heads/master/py/短剧聚合2.py",
+      "changeable": 1
     },
     {
       "key": "fuleixyx_荐片",
