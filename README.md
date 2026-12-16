@@ -12,7 +12,7 @@
 ## 一、源可用性状态
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-15 19:04:35（北京时间） · 成功 **19/19** 个源
+> 🔄 最近更新：2026-12-16 14:51:50（北京时间） · 成功 **19/19** 个源
 
 | 配置源 | 状态 | 使用地址 |
 | --- | --- | --- |
@@ -23,7 +23,7 @@
 | 潇洒 | ✅ 成功 | `https://0.wudaozhe.net/tvbox/潇洒.json` |
 | 嗷呜 | ✅ 成功 | `https://0.wudaozhe.net/tvbox/嗷呜.json` |
 | 幸福年年 | ✅ 成功 | `https://0.wudaozhe.net/tvbox/幸福年年.json` |
-| 肥猫 | ✅ 成功 | `https://0.wudaozhe.net/tvbox/肥猫.json` |
+| 肥猫 | ✅ 成功 | `http://肥猫.net/tv` |
 | 菜妮丝 | ✅ 成功 | `https://0.wudaozhe.net/tvbox/菜妮丝.json` |
 | 南风 | ✅ 成功 | `https://0.wudaozhe.net/tvbox/南风.json` |
 | 老张 | ✅ 成功 | `https://0.wudaozhe.net/tvbox/老张.json` |

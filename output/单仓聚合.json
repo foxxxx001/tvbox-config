@@ -3017,6 +3017,21 @@
       "filterable": 0
     },
     {
+      "key": "HonHon",
+      "name": "🍅┆红红┆短剧",
+      "type": 3,
+      "api": "csp_HonHon",
+      "searchable": 1,
+      "quickSearch": 1,
+      "genre": "shortdrama",
+      "filterable": 1,
+      "changeable": 0,
+      "ext": {
+        "host": "https://honhon.wya6.com",
+        "quality": "http:///1080p"
+      }
+    },
+    {
       "key": "Wogg",
       "name": "👽️┆玩偶┆4K",
       "type": 3,
@@ -3104,6 +3119,15 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "http:///Ae2KaGrZp917fFdgK7DzmPkO0EuptK+x3AX/duxxQa6iuJ4owFap9l0XsV+q7Vbt1cP2vPtslYM/g18oWS6OmpI="
+    },
+    {
+      "key": "huisong",
+      "name": "🌫┆灰松┆4K",
+      "type": 3,
+      "api": "csp_HuiSong",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "XieHui",
@@ -3239,14 +3263,6 @@
       "ext": "http:///AbUdOHO0/FwNUT1oLFDxkg8em5u5vecnExPH0oxblPs7gYcb/wP7HhYlw6t/I3GADr+9DMVOy2SGCU9q6VRZgG2IdL2F4qgbFBKPnemv9pu4"
     },
     {
-      "key": "zhiqiu",
-      "name": "☘️┆听风┆知秋",
-      "type": 3,
-      "api": "csp_zhiqiu",
-      "searchable": 1,
-      "ext": "http:///ATuDzsbtXNA1mpnRWIpcUB8B2+hY3LMP/3Z1xXurADboE8cAKUOjUN6TXimsApauJg/X7yLotzgNXhCsjAn5wuQ="
-    },
-    {
       "key": "fishhxq",
       "name": "💃┆韩圈┆影视",
       "type": 3,
@@ -3267,6 +3283,24 @@
           "https://jx.xmflv.com/?url="
         ]
       }
+    },
+    {
+      "key": "huahuo",
+      "name": "🎆┆花火┆APP",
+      "type": 3,
+      "api": "csp_HuaHuo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "liubai",
+      "name": "📄┆留白┆APP",
+      "type": 3,
+      "api": "csp_LiuBai",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "Rebo",
@@ -3370,7 +3404,7 @@
       "searchable": 1,
       "ext": {
         "site": [
-          "https://sidhub.cc",
+          "https://seedog.cc",
           "https://seeduck.cc",
           "https://hubdog.cc"
         ]
@@ -3656,21 +3690,6 @@
       "changeable": 1
     },
     {
-      "key": "HonHon",
-      "name": "🍅┆红红┆短剧",
-      "type": 3,
-      "api": "csp_HonHon",
-      "searchable": 1,
-      "quickSearch": 1,
-      "genre": "shortdrama",
-      "filterable": 1,
-      "changeable": 0,
-      "ext": {
-        "host": "https://honhon.wya6.com",
-        "quality": "http:///1080p"
-      }
-    },
-    {
       "key": "DJHub",
       "name": "🎭┆短剧┆聚合",
       "type": 3,
@@ -3876,7 +3895,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261213】🐮",
+      "name": "🐮【更新日期:20261215】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -8013,6 +8032,7 @@
       "key": "PanMarket",
       "name": "🐼┃网盘┃应用",
       "type": 3,
+      "timeout": 30,
       "api": "csp_PanMarket",
       "searchable": 0,
       "style": {
@@ -8053,15 +8073,13 @@
       "ext": {
         "site_urls": [
           "http://sd.sduc.live/",
-          "http://go.sduc.live/",
-          "http://sd.sduc.store/",
           "http://go.sduc.store/"
         ],
         "threadinfo": {
           "chunksize": 512,
           "threads": 16
         },
-        "url_key": "http:///FeiMaoUC"
+        "url_key": "FeiMaoUC"
       }
     },
     {
@@ -8084,7 +8102,7 @@
           "chunksize": 512,
           "threads": 16
         },
-        "url_key": "http:///Duopan2"
+        "url_key": "Duopan2"
       }
     },
     {
@@ -8107,14 +8125,14 @@
       "type": 3,
       "api": "csp_AppDrama2",
       "ext": {
-        "appName": "http:///小苹果",
-        "publicKey": "http:///MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
-        "dataKey": "http:///S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
-        "dataIv": "http:///OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "http:///com.juechufsh.android.xpg1",
+        "appName": "小苹果",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.juechufsh.android.xpg1",
         "host": "",
         "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
-        "version": "http:///1.0.0.3",
+        "version": "1.0.0.3",
         "decrypt": "0"
       }
     },
@@ -8131,14 +8149,14 @@
       "type": 3,
       "api": "csp_AppDrama2",
       "ext": {
-        "appName": "http:///华谊",
-        "publicKey": "http:///MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
-        "dataKey": "http:///V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=",
-        "dataIv": "http:///OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "http:///com.lxf.sncgtzxyx",
+        "appName": "华谊",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+        "dataKey": "V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.lxf.sncgtzxyx",
         "host": "",
         "site": "https://1851089669.cdn.123clouddisk.com/1851089669/44107727",
-        "version": "http:///6.0.0.1",
+        "version": "6.0.0.1",
         "decrypt": "1"
       }
     },
@@ -8148,14 +8166,14 @@
       "type": 3,
       "api": "csp_AppDrama2",
       "ext": {
-        "appName": "http:///电影天堂",
-        "publicKey": "http:///MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
-        "dataKey": "http:///D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==",
-        "dataIv": "http:///OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "http:///com.dytiantang.one",
+        "appName": "电影天堂",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB",
+        "dataKey": "D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.dytiantang.one",
         "host": "",
         "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
-        "version": "http:///3.0.0.7",
+        "version": "3.0.0.7",
         "decrypt": "0"
       }
     },
@@ -8165,14 +8183,14 @@
       "type": 3,
       "api": "csp_AppDrama2",
       "ext": {
-        "appName": "http:///橘汁",
-        "publicKey": "http:///MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
-        "dataKey": "http:///OW1WBLFZCLJ0WTNJQMRSZ2DYSGNBPT0=",
-        "dataIv": "http:///OC1A06E197EF10CF3F6058CA7A803B5E",
-        "pkg": "http:///com.mxj.wylcjbxyx",
+        "appName": "橘汁",
+        "publicKey": "MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB",
+        "dataKey": "OW1WBLFZCLJ0WTNJQMRSZ2DYSGNBPT0=",
+        "dataIv": "OC1A06E197EF10CF3F6058CA7A803B5E",
+        "pkg": "com.mxj.wylcjbxyx",
         "host": "",
         "site": "https://123-1349250429.cos.ap-shanghai.myqcloud.com/app.txt",
-        "version": "http:///3.0.2.4",
+        "version": "3.0.2.4",
         "decrypt": "1"
       }
     },
@@ -8201,10 +8219,11 @@
       "filterable": 1
     },
     {
-      "key": "csp_Tvyb",
-      "name": "🌤︎️┃云播┃影视",
+      "key": "csp_Jpys",
+      "name": "🥇️┃金牌┃影视",
       "type": 3,
-      "api": "csp_Tvyb"
+      "api": "csp_Jpys",
+      "ext": "https://m.vv3nwjk.com"
     },
     {
       "key": "白天鹅",
@@ -8213,11 +8232,10 @@
       "api": "csp_AppTe"
     },
     {
-      "key": "csp_Jpys",
-      "name": "🥇️┃金牌┃影视",
+      "key": "csp_Tvyb",
+      "name": "🌤︎️┃云播┃影视",
       "type": 3,
-      "api": "csp_Jpys",
-      "ext": "https://m.vv3nwjk.com"
+      "api": "csp_Tvyb"
     },
     {
       "key": "feimao_荐片",
@@ -8352,7 +8370,7 @@
       "key": "儿童",
       "name": "📚┃儿童┃启蒙",
       "type": 3,
-      "api": "http:///api/drpy2.min.js",
+      "api": "./api/drpy2.min.js",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
@@ -8360,7 +8378,7 @@
         "type": "rect",
         "ratio": 1.597
       },
-      "ext": "http:///js/兔小贝.js"
+      "ext": "./js/兔小贝.js"
     },
     {
       "key": "feimao_push_agent",
@@ -8369,7 +8387,7 @@
       "api": "csp_Push",
       "playerType": "1",
       "searchable": 0,
-      "ext": "http:///.json/txt/ken.txt"
+      "ext": ".json/txt/ken.txt"
     },
     {
       "key": "cainishi_豆瓣",
@@ -15741,12 +15759,12 @@
     {
       "name": "Json聚合",
       "type": 3,
-      "url": "http:///Demo"
+      "url": "Demo"
     },
     {
       "name": "Web聚合",
       "type": 3,
-      "url": "http:///Web"
+      "url": "Web"
     },
     {
       "name": "qiyi[官源]",
