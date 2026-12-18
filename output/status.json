@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 02:46:05",
+  "updated_at": "2026-12-18 15:33:12",
   "repo": "foxxxx001/tvbox-config",
   "sources": [
     {
@@ -132,8 +132,9 @@
       "id": "fuleixyx",
       "name": "芙蕾",
       "ok": true,
-      "used_url": "https://gitee.com/fuleishu/fulei/raw/master/fuleixyx.json",
-      "error": null
+      "used_url": "(缓存)",
+      "error": "HTTPSConnectionPool(host='gitee.com', port=443): Read timed out. (read timeout=20)",
+      "cached": true
     }
   ]
 }
