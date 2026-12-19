@@ -2476,7 +2476,7 @@
     },
     {
       "key": "点我切源",
-      "name": "片单┃ <修复所有>",
+      "name": "片单┃ <Fix夸父AI瓜子看球>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -2513,15 +2513,6 @@
       }
     },
     {
-      "key": "YGP",
-      "name": "🚀荐影┃预告片",
-      "type": 3,
-      "api": "csp_YGPGuard",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
-    },
-    {
       "key": "MTV1",
       "name": "🎙️易听┃音乐",
       "type": 3,
@@ -2548,6 +2539,15 @@
         "ratio": 1.597
       },
       "ext": {}
+    },
+    {
+      "key": "AiDj",
+      "name": "❤️AI剧┃弹幕",
+      "type": 3,
+      "api": "csp_AiDjGuard",
+      "quickSearch": 0,
+      "searchable": 1,
+      "changeable": 0
     },
     {
       "key": "seed",
@@ -2732,21 +2732,6 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1
-    },
-    {
-      "key": "AiDj",
-      "name": "❤️AI剧┃弹幕",
-      "type": 3,
-      "api": "csp_AiDjGuard",
-      "ext": {
-        "type": "http://www.饭太硬.net/video",
-        "name": "http://www.饭太硬.net/短剧",
-        "danMu": false
-      },
-      "indexs": 0,
-      "quickSearch": 1,
-      "searchable": 1,
-      "changeable": 0
     },
     {
       "key": "新6V",
@@ -2963,7 +2948,7 @@
       }
     },
     {
-      "key": "moyu_YGP",
+      "key": "YGP",
       "name": "🔔┆新片┆预告",
       "type": 3,
       "api": "csp_YGP",
@@ -3895,7 +3880,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261217】🐮",
+      "name": "🐮【更新日期:20261218】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -15012,10 +14997,9 @@
       "url": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u"
     },
     {
-      "name": "综合",
+      "name": "Supprise",
       "type": 0,
-      "url": "http://193.123.86.190:14888/TV/iptv.php",
-      "ua": "bingcha/1.1 (mianfeifenxiang)",
+      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "playerType": 2
     },
     {
@@ -15114,6 +15098,13 @@
       "url": "https://zhangqun1818.serv00.net/zq/野火改.txt",
       "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+    {
+      "name": "综合",
+      "type": 0,
+      "url": "http://193.123.86.190:14888/TV/iptv.php",
+      "ua": "bingcha/1.1 (mianfeifenxiang)",
+      "playerType": 2
     },
     {
       "name": "挺好直播",
