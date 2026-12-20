@@ -3880,7 +3880,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261218】🐮",
+      "name": "🐮【更新日期:20261219】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -15259,8 +15259,7 @@
     {
       "name": "歌手直播",
       "type": 0,
-      "url": "https://mgtv.ottiptv.cc/mglist.m3u",
-      "ua": "okhttp/3.15"
+      "url": "https://mgtv.ottiptv.cc/mglist.m3u"
     },
     {
       "name": "wqwqwq",
