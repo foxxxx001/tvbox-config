@@ -4882,20 +4882,19 @@
       }
     },
     {
-      "key": "快映fox",
-      "name": "快映 • APP",
-      "type": 3,
-      "api": "csp_AppFox",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "https://www.pjb777.top/ky4kbgq7b273.json"
-    },
-    {
       "key": "一起影视",
       "name": "一起 • APP",
       "type": 3,
       "api": "csp_AppYQK",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "天鹅",
+      "name": "天鹅 • APP",
+      "type": 3,
+      "api": "csp_AppTe",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -4924,22 +4923,6 @@
         "sk": "https://9877.kstore.space/WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
         "client": "https://9877.kstore.space/8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
         "sign": "https://9877.kstore.space/ddtvf65f3a83d6d9ad6f"
-      }
-    },
-    {
-      "key": "马猴影视",
-      "name": "马猴 • APP",
-      "type": 3,
-      "api": "csp_App3Q",
-      "ext": {
-        "host": "https://skykb.com",
-        "finger": "https://9877.kstore.space/SF-A962FEC75DA28D7514F2A16580334272A78AC0A8429F10C94F47C1BAFC876E3F",
-        "updateId": "https://9877.kstore.space/43c1ef69-3748-aaeb-317f-c621c77653ee",
-        "deviceBrand": "https://9877.kstore.space/vivo",
-        "deviceModel": "https://9877.kstore.space/V2309A",
-        "pkg": "https://9877.kstore.space/com.damahou.tv",
-        "sk": "https://9877.kstore.space/SK-woniu-thanks",
-        "ver": "1"
       }
     },
     {
@@ -5227,25 +5210,6 @@
           "https://666.666291.xyz",
           "https://www.muou.site",
           "https://www.muou.asia"
-        ]
-      },
-      "timeout": 60
-    },
-    {
-      "key": "蜡笔",
-      "name": "蜡笔 • 4K",
-      "type": 3,
-      "api": "csp_PanWebShare",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "https://www.fmcf.fun",
-          "https://www.mmpanpan.site",
-          "http://tvpanpan.site",
-          "http://www.tvpanpan.site"
         ]
       },
       "timeout": 60
@@ -5813,6 +5777,16 @@
       "name": "趣盘 • 搜索",
       "type": 3,
       "api": "csp_QuPanSo",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "timeout": 60
+    },
+    {
+      "key": "鬼鬼",
+      "name": "鬼鬼 • 搜索",
+      "type": 3,
+      "api": "csp_GuiGui",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0,
@@ -7036,7 +7010,7 @@
       }
     },
     {
-      "key": "xinfunianian_马猴影视",
+      "key": "马猴影视",
       "name": "马猴 • APP",
       "type": 3,
       "api": "csp_App3Q",
@@ -7812,7 +7786,7 @@
       "timeout": 60
     },
     {
-      "key": "鬼鬼",
+      "key": "xinfunianian_鬼鬼",
       "name": "鬼鬼 • 搜索",
       "type": 3,
       "api": "csp_GuiGui",
@@ -9570,7 +9544,7 @@
       }
     },
     {
-      "key": "nanfeng_蜡笔",
+      "key": "蜡笔",
       "name": "🖍︎蜡笔",
       "type": 3,
       "api": "csp_kongbai",
