@@ -2476,7 +2476,7 @@
     },
     {
       "key": "点我切源",
-      "name": "片单┃ <Fix所有>",
+      "name": "片单┃ <Fix瓜子>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -8765,6 +8765,16 @@
       "changeable": 0,
       "ext": "https://ghproxy.monkeyray.net/raw.githubusercontent.com/yoursmile66/TVBox/main/Guazi",
       "jar": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png"
+    },
+    {
+      "key": "金牌",
+      "name": "🥇金牌",
+      "type": 3,
+      "api": "csp_Jpys",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://ghproxy.monkeyray.net/raw.githubusercontent.com/yoursmile66/TVBox/main/7lj763gg402i7942463j9j9jg355969gl7g6ij45j8i73l2k5l"
     },
     {
       "key": "天天",
