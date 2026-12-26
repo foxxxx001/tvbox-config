@@ -15042,7 +15042,6 @@
       "url": "http://193.123.86.190:14888/TV/iptv.php",
       "ua": "bingcha/1.1 (mianfeifenxiang) "
     },
-    {},
     {
       "key": "KafLive",
       "name": "咖啡体育",
@@ -15058,6 +15057,7 @@
       "timeout": 10,
       "ua": "okHttp/Mod-1.5.0.0"
     },
+    {},
     {
       "name": "Gather「果」",
       "type": 3,
